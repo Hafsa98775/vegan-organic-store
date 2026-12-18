@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vegan Fresh Organic | Farm-to-Table Produce</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top vegan-navbar">
+    <div class="container">
+
+      <a class="vegan-brand" href="index.html">
+        <span class="leaf-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M19.5 4.5C11.5 4.5 5 10.5 5 18.5c0 .55.45 1 1 1 8 0 14-6.5 14-14.5 0-.28-.22-.5-.5-.5Z" fill="currentColor"/>
+            <path d="M7.5 16.5C11 13 14.5 10 18 7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="15.5" cy="9.5" r="1.4" fill="#ffffff"/>
+          </svg>
+        </span>
+
+        <span class="brand-text-wrap">
+          <span class="brand-main">Vegan</span>
+          <span class="brand-sub">Farm Harvest</span>
+        </span>
+      </a>
+
+      <button class="navbar-toggler bg-light" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#veganNav"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="veganNav">
+        <ul class="navbar-nav mx-auto vegan-nav-links">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="shop.html">Our Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <a href="shop.html" class="btn btn-shop-cta">
+          Shop
+          <span class="cart-counter-badge" id="navCartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <header class="hero-banner">
+    <div class="container hero-inner text-center">
+      <span class="hero-kicker">100% Certified Organic Farm Harvest</span>
+      <h1 class="hero-headline display-heading" id="heroHeadline">FRESH<br>ORGANIC</h1>
+      <p class="hero-subtitle">
+        Crisp seasonal vegetables picked at dawn and delivered straight from local farms to your kitchen.
+      </p>
+      <a href="shop.html" class="btn btn-shop-cta">Explore All Produce</a>
+    </div>
+  </header>
+
+  <!-- CATEGORY STRIP -->
+  <section class="category-strip-wrapper" aria-label="Produce Categories">
+    <div class="container">
+      <div class="category-white-pill">
+        <div class="row g-2 justify-content-center">
+          <div class="col-6 col-md">
+            <div class="cat-card-item tint-leafy" data-category="leafy">
+              <div class="cat-thumb"><span class="cat-veggie-icon">🥬</span><span>Leafy Greens</span></div>
+              <div class="cat-side-label">Leafy</div>
+            </div>
+          </div>
+          <div class="col-6 col-md">
+            <div class="cat-card-item tint-peppers" data-category="peppers">
+              <div class="cat-thumb"><span class="cat-veggie-icon">🫑</span><span>Bell Peppers</span></div>
+              <div class="cat-side-label">Peppers</div>
+            </div>
+          </div>
+          <div class="col-6 col-md">
+            <div class="cat-card-item tint-gourds" data-category="gourds">
+              <div class="cat-thumb"><span class="cat-veggie-icon">🍆</span><span>Eggplant</span></div>
+              <div class="cat-side-label">Gourds</div>
+            </div>
+          </div>
+          <div class="col-6 col-md">
+            <div class="cat-card-item tint-cauli" data-category="cauli">
+              <div class="cat-thumb"><span class="cat-veggie-icon">🥦</span><span>Cauliflower</span></div>
+              <div class="cat-side-label">Florets</div>
+            </div>
+          </div>
+          <div class="col-6 col-md">
+            <div class="cat-card-item tint-root active" data-category="all">
+              <div class="cat-thumb"><span class="cat-veggie-icon">🥕</span><span>All Produce</span></div>
+              <div class="cat-side-label">All</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- FEATURED PRODUCTS (3x3 GRID) -->
+    <section class="py-5 mt-3" id="products-section">
+      <div class="container">
+        <div class="section-heading-wrap">
+          <span class="products-kicker">FRESH FROM THE FARM</span>
+          <h2 class="section-heading">Vegetables Delivered Daily</h2>
+          <p class="section-subtitle">Chemical-free produce harvested fresh every morning and packed with care.</p>
+        </div>
+        <div class="row g-4 justify-content-center" id="homeFeaturedGrid"></div>
+      </div>
+    </section>
+
+    <!-- FRESHNESS TRUST BANNER (2-COLUMN MOCKUP STYLE) -->
+    <section class="container" id="freshness-section">
+      <div class="trust-banner trust-banner-split">
+        <div class="row align-items-center g-4 w-100">
+          <div class="col-lg-7">
+            <span class="shelf-badge-tag">Direct From Local Growers</span>
+            <h2 class="trust-banner-title">Freshness<br>You Can Trust</h2>
+            <p class="trust-banner-text">
+              Every basket is hand-picked at sunrise with zero synthetic pesticides, keeping natural crunch, nutrients, and farm flavor intact.
+            </p>
+            <a href="about.html" class="btn-explore-more">Explore More</a>
+          </div>
+          <div class="col-lg-5 text-center">
+            <img
+              src="assets/vegetable img 1.webp"
+              alt="Smiling grower with fresh organic vegetables"
+              class="trust-farmer-img"
+              loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NATURE'S FRESH BASKET + 6 SRS-MATCHED CATEGORY BADGES -->
+    <section class="basket-showcase" id="basket-showcase">
+      <div class="container">
+        <div class="basket-heading text-center">
+          <span class="basket-kicker">100% NATURAL & FRESH</span>
+          <h2>NATURE'S FRESH BASKET</h2>
+          <p>Discover nature's goodness with every harvest.</p>
+        </div>
+
+        <div class="basket-display basket-six-usp">
+          <a href="#products-section" class="basket-category usp-left-1" data-category="leafy"><span>🥬</span><small>Leafy Greens</small></a>
+          <a href="#products-section" class="basket-category usp-left-2" data-category="peppers"><span>🫑</span><small>Bell Peppers</small></a>
+          <a href="#products-section" class="basket-category usp-left-3" data-category="gourds"><span>🍆</span><small>Gourds</small></a>
+
+          <div class="basket-image-wrap">
+            <img src="assets/vegetable img.webp" alt="Vegan organic tote basket filled with fresh produce" loading="lazy">
+          </div>
+
+          <a href="#products-section" class="basket-category usp-right-1" data-category="cauli"><span>🥦</span><small>Florets</small></a>
+          <a href="#products-section" class="basket-category usp-right-2" data-category="root"><span>🥕</span><small>Root Veggies</small></a>
+          <a href="#products-section" class="basket-category usp-right-3" data-category="all"><span>🌱</span><small>All Produce</small></a>
+        </div>
+
+        <div class="basket-benefits">
+          <span><i>🌱</i> Naturally Grown</span>
+          <span><i>🚜</i> Farm To Home</span>
+          <span><i>💚</i> Fresh Every Day</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="vegan-footer">
+    <div class="footer-hills" aria-hidden="true"></div>
+    <div class="container position-relative" style="z-index: 2;">
+      <div class="row g-4 align-items-start">
+        <div class="col-md-5">
+          <h3 class="h5 fw-bold text-white mb-2">Vegan Fresh Organic</h3>
+          <p class="small mb-2">Farm-fresh vegan groceries and organic produce delivered with care from local organic fields.</p>
+          <span class="footer-pill">Certified Chemical-Free Harvest</span>
+        </div>
+        <div class="col-md-3">
+          <h4 class="h6 fw-bold text-white mb-2">Pages</h4>
+          <ul class="list-unstyled small footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Our Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h4 class="h6 fw-bold text-white mb-2">Support</h4>
+          <a href="mailto:support@veganfreshorganic.com" class="small text-white text-decoration-underline">support@veganfreshorganic.com</a>
+          <p class="small mb-0 mt-1">Daily Delivery: 7:00 AM - 9:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom-bar">
+        <span>© 2026 Vegan Fresh Organic</span>
+        <span>Freshness You Can Trust</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/app.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      renderShelfCards("homeFeaturedGrid", PRODUCTS.slice(0, 9));
+      setupCategoryFilter("homeFeaturedGrid");
+
+      document.querySelectorAll(".basket-category").forEach(button => {
+        button.addEventListener("click", function(event) {
+          event.preventDefault();
+          const category = this.dataset.category;
+          const originalCategory = document.querySelector(`.cat-card-item[data-category="${category}"]`);
+          if (originalCategory) {
+            originalCategory.click();
+          } else {
+            document.querySelectorAll(".cat-card-item[data-category]").forEach(c => c.classList.remove("active"));
+            const filtered = category === "all" ? PRODUCTS.slice(0, 9) : PRODUCTS.filter(p => p.category === category);
+            renderShelfCards("homeFeaturedGrid", filtered);
+          }
+          document.querySelector("#products-section").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      const heroHeadline = document.getElementById("heroHeadline");
+      if (heroHeadline) {
+        heroHeadline.addEventListener("click", () => {
+          heroHeadline.classList.remove("hero-click-shake");
+          void heroHeadline.offsetWidth;
+          heroHeadline.classList.add("hero-click-shake");
+        });
+      }
+    });
+  </script>
+</body>
+</html>

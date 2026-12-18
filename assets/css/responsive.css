@@ -1,0 +1,66 @@
+@media (max-width: 991.98px) {
+  .hero-banner {
+    min-height: 480px;
+    padding: 44px 0 115px;
+  }
+
+  .hero-produce-img {
+    max-height: 185px;
+  }
+
+  .category-strip-wrapper {
+    margin-top: -46px;
+  }
+
+  .trust-banner {
+    padding: 44px 28px;
+    min-height: 320px;
+    background:
+      linear-gradient(180deg, rgba(27, 67, 30, 0.9) 0%, rgba(27, 67, 30, 0.75) 100%),
+      url('../vegetable img 2.webp') center / cover no-repeat;
+    text-align: center;
+  }
+
+  .trust-banner-text {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+    padding: 12px 0;
+  }
+
+  .hero-banner {
+    min-height: 430px;
+    padding: 36px 0 95px;
+  }
+
+  .hero-headline {
+    font-size: clamp(2.8rem, 11vw, 4.2rem);
+  }
+
+  .hero-produce-img {
+    max-height: 155px;
+  }
+
+  .category-strip-wrapper {
+    margin-top: -36px;
+  }
+
+  .cat-card-item {
+    height: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-headline {
+    font-size: 2.5rem;
+  }
+
+  .cat-card-item {
+    height: 64px;
+  }
+}
