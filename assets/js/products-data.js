@@ -1,11 +1,177 @@
-const PRODUCTS = Object.freeze([
-  { id: 1, name: "Fresh Tomato", category: "root", price: 2.50, unit: "1 kg", tag: "Vine Ripened", desc: "Juicy organic tomatoes for daily salads and cooking.", icon: "🍅", image: "" },
-  { id: 2, name: "Fresh Potato", category: "root", price: 1.90, unit: "1 kg", tag: "Farm Soil", desc: "Clean earthy potatoes ideal for roasting and mash.", icon: "🥔", image: "" },
-  { id: 3, name: "Fresh Onion", category: "root", price: 1.60, unit: "1 kg", tag: "Daily Staple", desc: "Crisp red onions with balanced kitchen aroma.", icon: "🧅", image: "" },
-  { id: 4, name: "Purple Cabbage", category: "leafy", price: 2.30, unit: "1 head", tag: "Crisp Leaf", desc: "Vibrant purple cabbage for slaws and bowls.", icon: "🥬", image: "" },
-  { id: 5, name: "Fresh Broccoli", category: "cauli", price: 2.90, unit: "500 g", tag: "Florets", desc: "Tight green florets packed with nutrients.", icon: "🥦", image: "" },
-  { id: 6, name: "Red Chili", category: "peppers", price: 1.40, unit: "200 g", tag: "Sun Picked", desc: "Fresh spicy red chilies for everyday seasoning.", icon: "🌶️", image: "" },
-  { id: 7, name: "Cucumber", category: "gourds", price: 1.70, unit: "500 g", tag: "Hydrating", desc: "Cool crisp cucumbers harvested each morning.", icon: "🥒", image: "" },
-  { id: 8, name: "Orange Pumpkin", category: "gourds", price: 3.40, unit: "1 kg", tag: "Harvest Pick", desc: "Sweet dense pumpkin for soups and baking.", icon: "🎃", image: "" },
-  { id: 9, name: "Yellow Pepper", category: "peppers", price: 3.10, unit: "500 g", tag: "Sweet Crunch", desc: "Bright yellow bell peppers rich in vitamin C.", icon: "🫑", image: "" }
-]);
+
+"use strict";
+
+const PRODUCTS = [
+  {
+    id: 1,
+    name: "Fresh Tomato",
+    category: "peppers",
+    price: 3.49,
+    unit: "1 kg",
+    tag: "Farm Picked",
+    icon: "🍅",
+    origin: "Green Valley Organic Farm",
+    nutrition: "Rich in Vitamin C, Potassium & Lycopene",
+    desc: "Juicy, sun-ripened tomatoes harvested fresh.",
+    popularity: 98,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 2,
+    name: "Fresh Potato",
+    category: "root",
+    price: 2.99,
+    unit: "2 kg",
+    tag: "Best Seller",
+    icon: "🥔",
+    origin: "Highland Organic Fields",
+    nutrition: "High in Fiber and Vitamin B6",
+    desc: "Naturally grown potatoes with an earthy flavor.",
+    popularity: 95,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 3,
+    name: "Fresh Onion",
+    category: "root",
+    price: 2.49,
+    unit: "1 kg",
+    tag: "Daily Essential",
+    icon: "🧅",
+    origin: "Green Valley Organic Farm",
+    nutrition: "Contains Antioxidants and Vitamin C",
+    desc: "Crisp onions for everyday cooking.",
+    popularity: 91,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 4,
+    name: "Purple Cabbage",
+    category: "leafy",
+    price: 4.29,
+    unit: "1 head",
+    tag: "Superfood",
+    icon: "🥬",
+    origin: "Riverbend Eco Farms",
+    nutrition: "Rich in Vitamin K and Vitamin C",
+    desc: "Crunchy purple cabbage for fresh salads.",
+    popularity: 84,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 5,
+    name: "Fresh Broccoli",
+    category: "cauli",
+    price: 3.99,
+    unit: "500 g",
+    tag: "Fresh Choice",
+    icon: "🥦",
+    origin: "Riverbend Eco Farms",
+    nutrition: "Contains Vitamin K, Folate and Iron",
+    desc: "Fresh green broccoli florets.",
+    popularity: 93,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 6,
+    name: "Red Chili",
+    category: "peppers",
+    price: 1.99,
+    unit: "250 g",
+    tag: "Spicy Fresh",
+    icon: "🌶️",
+    origin: "Sunburst Organic Growers",
+    nutrition: "Contains Vitamins A and C",
+    desc: "Fresh red chilies with natural aroma.",
+    popularity: 78,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 7,
+    name: "Cucumber",
+    category: "gourds",
+    price: 2.29,
+    unit: "1 kg",
+    tag: "Hydrating",
+    icon: "🥒",
+    origin: "Green Valley Organic Farm",
+    nutrition: "Contains Water and Vitamin K",
+    desc: "Cool, crisp cucumbers for daily meals.",
+    popularity: 89,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 8,
+    name: "Orange Pumpkin",
+    category: "gourds",
+    price: 4.99,
+    unit: "1.5 kg",
+    tag: "Seasonal Pick",
+    icon: "🎃",
+    origin: "Highland Organic Fields",
+    nutrition: "Rich in Beta-Carotene and Vitamin A",
+    desc: "Fresh pumpkin for soups and roasting.",
+    popularity: 82,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 9,
+    name: "Yellow Pepper",
+    category: "peppers",
+    price: 3.79,
+    unit: "500 g",
+    tag: "Crisp & Sweet",
+    icon: "🫑",
+    origin: "Sunburst Organic Growers",
+    nutrition: "Rich in Vitamin C and Fiber",
+    desc: "Sweet yellow peppers grown naturally.",
+    popularity: 87,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 10,
+    name: "Fresh Spinach",
+    category: "leafy",
+    price: 2.19,
+    unit: "250 g",
+    tag: "Leafy Fresh",
+    icon: "🌿",
+    origin: "Riverbend Eco Farms",
+    nutrition: "Contains Iron, Calcium and Vitamin A",
+    desc: "Tender spinach leaves for fresh meals.",
+    popularity: 96,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 11,
+    name: "Fresh Cauliflower",
+    category: "cauli",
+    price: 3.59,
+    unit: "1 head",
+    tag: "Farm Classic",
+    icon: "🥦",
+    origin: "Highland Organic Fields",
+    nutrition: "Contains Choline, Fiber and Vitamin C",
+    desc: "Fresh cauliflower harvested at peak quality.",
+    popularity: 86,
+    catalogueType: "organic-selection"
+  },
+  {
+    id: 12,
+    name: "Fresh Eggplant",
+    category: "gourds",
+    price: 2.89,
+    unit: "1 kg",
+    tag: "Fresh Pick",
+    icon: "🍆",
+    origin: "Green Valley Organic Farm",
+    nutrition: "Contains Fiber and Manganese",
+    desc: "Fresh eggplants with tender texture.",
+    popularity: 80,
+    catalogueType: "organic-selection"
+  }
+];
+
+if (typeof window !== "undefined") {
+  window.PRODUCTS = PRODUCTS;
+}

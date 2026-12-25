@@ -1,18 +1,25 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>About Us | Vegan Fresh Organic</title>
+
+  <meta name="description" content="Learn about Vegan Fresh Organic, our farm-to-table approach, fresh produce and sustainable packaging.">
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
+
 <body>
 
-  <!-- Top navigation bar -->
+  <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg sticky-top vegan-navbar">
     <div class="container">
+
       <a class="vegan-brand" href="index.html">
         <span class="leaf-badge" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -21,99 +28,361 @@
             <circle cx="15.5" cy="9.5" r="1.4" fill="#ffffff"/>
           </svg>
         </span>
+
         <span class="brand-text-wrap">
           <span class="brand-main">Vegan</span>
           <span class="brand-sub">Farm Harvest</span>
         </span>
       </a>
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#veganNav" aria-label="Toggle navigation">
+      <button
+        class="navbar-toggler bg-light"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#veganNav"
+        aria-controls="veganNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+
         <span class="navbar-toggler-icon"></span>
       </button>
 
       <div class="collapse navbar-collapse" id="veganNav">
+
         <ul class="navbar-nav mx-auto vegan-nav-links">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="shop.html">Our Products</a></li>
-          <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="shop.html">Our Products</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="about.html">About Us</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
         </ul>
-        <a href="shop.html" class="btn btn-shop-cta">
-          Shop <span class="cart-counter-badge" id="navCartCount">0</span>
+
+        <a href="cart.html" class="btn btn-shop-cta">
+          Cart
+          <span class="cart-counter-badge" id="navCartCount">0</span>
         </a>
+
       </div>
     </div>
   </nav>
 
-  <!-- Brand trust story -->
-  <main class="container py-5">
-    <div class="trust-banner my-2">
-      <div class="w-100">
-        <span class="shelf-badge-tag">Our Farm Story</span>
-        <h1 class="trust-banner-title">Pure, Chemical-Free<br>Organic Farming</h1>
-        <p class="trust-banner-text">
-          Vegan Fresh Organic partners directly with local growers to harvest seasonal vegetables at sunrise with zero synthetic pesticides.
-        </p>
-        <a href="shop.html" class="btn-explore-more">Browse Fresh Produce</a>
-      </div>
-    </div>
+  <!-- ABOUT CONTENT -->
+  <main>
 
-    <div class="row g-4 mt-3 text-center">
-      <div class="col-md-4">
-        <div class="farm-showcase-box h-100">
-          <h3 class="h5 fw-bold mb-2" style="color: var(--forest-green);">100% Organic Soil</h3>
-          <p class="small text-muted mb-0">Naturally enriched compost and clean water keep every crop nutrient-dense.</p>
+    <section class="container py-5">
+
+      <div class="trust-banner my-2">
+        <div class="w-100">
+
+          <span class="shelf-badge-tag">Our Farm Story</span>
+
+          <h1 class="trust-banner-title">
+            Fresh Produce,<br>
+            Naturally Grown
+          </h1>
+
+          <p class="trust-banner-text">
+            Vegan Fresh Organic connects customers with fresh seasonal
+            produce and local growers. Our goal is to make fresh vegetables
+            and responsible shopping easier for everyone.
+          </p>
+
+          <a href="shop.html" class="btn-explore-more">
+            Browse Fresh Produce
+          </a>
+
         </div>
       </div>
-      <div class="col-md-4">
-        <div class="farm-showcase-box h-100">
-          <h3 class="h5 fw-bold mb-2" style="color: var(--forest-green);">Picked At Dawn</h3>
-          <p class="small text-muted mb-0">Vegetables are harvested early morning so natural crunch and flavor stay intact.</p>
+
+      <!-- FARM VALUES -->
+      <section class="row g-4 mt-3 text-center">
+
+        <div class="col-md-4">
+          <div class="farm-showcase-box h-100 p-4">
+            <div class="fs-1 mb-3" aria-hidden="true">🌱</div>
+
+            <h2 class="h5 fw-bold mb-2" style="color: var(--forest-green);">
+              Natural Growing
+            </h2>
+
+            <p class="small text-muted mb-0">
+              We highlight fresh produce and responsible growing practices
+              through our farm-to-table concept.
+            </p>
+          </div>
         </div>
-      </div>
-      <div class="col-md-4">
-        <div class="farm-showcase-box h-100">
-          <h3 class="h5 fw-bold mb-2" style="color: var(--forest-green);">Eco Packaging</h3>
-          <p class="small text-muted mb-0">Thoughtful, low-waste packing keeps produce fresh from field to kitchen.</p>
+
+        <div class="col-md-4">
+          <div class="farm-showcase-box h-100 p-4">
+            <div class="fs-1 mb-3" aria-hidden="true">🌄</div>
+
+            <h2 class="h5 fw-bold mb-2" style="color: var(--forest-green);">
+              Fresh Harvest
+            </h2>
+
+            <p class="small text-muted mb-0">
+              Seasonal vegetables and carefully selected produce help bring
+              freshness to everyday meals.
+            </p>
+          </div>
         </div>
-      </div>
-    </div>
+
+        <div class="col-md-4">
+          <div class="farm-showcase-box h-100 p-4">
+            <div class="fs-1 mb-3" aria-hidden="true">♻️</div>
+
+            <h2 class="h5 fw-bold mb-2" style="color: var(--forest-green);">
+              Eco Packaging
+            </h2>
+
+            <p class="small text-muted mb-0">
+              Our project promotes thoughtful packaging and reduced
+              unnecessary waste.
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- OUR MISSION -->
+      <section class="row align-items-center g-4 mt-5 py-4">
+
+        <div class="col-lg-6">
+          <div class="p-4 rounded-4" style="background: var(--mint-cream, #F1F8E9);">
+            <div class="text-center py-5">
+              <span style="font-size: 5rem;" aria-hidden="true">🥬🍅🥕</span>
+              <h2 class="h4 fw-bold mt-3" style="color: var(--forest-green);">
+                Freshness from Farm to Table
+              </h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <span class="shelf-badge-tag">Our Mission</span>
+
+          <h2 class="fw-bold mt-3">
+            Making Fresh Food Shopping Simple
+          </h2>
+
+          <p class="text-muted">
+            Vegan Fresh Organic is a frontend e-commerce project designed
+            to showcase fresh vegetables, product information and a
+            convenient online shopping experience.
+          </p>
+
+          <p class="text-muted">
+            Customers can explore product categories, view product details,
+            choose available package sizes and manage their shopping cart.
+          </p>
+
+          <a href="shop.html" class="btn btn-success mt-2">
+            Explore Our Shop
+          </a>
+        </div>
+
+      </section>
+
+    </section>
+
   </main>
 
-  <!-- Footer -->
-  <footer class="vegan-footer">
+  <!-- FOOTER -->
+  <footer class="vegan-footer" id="siteFooter">
+
     <div class="footer-hills" aria-hidden="true"></div>
+
     <div class="container position-relative" style="z-index: 2;">
+
       <div class="row g-4 align-items-start">
-        <div class="col-md-5">
-          <h3 class="h5 fw-bold text-white mb-2">Vegan Fresh Organic</h3>
-          <p class="small mb-2">Farm-fresh vegan groceries and organic produce delivered with care from local organic fields.</p>
-          <span class="footer-pill">Certified Chemical-Free Harvest</span>
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="d-flex align-items-center gap-2 mb-2">
+
+            <span class="leaf-badge footer-leaf-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M19.5 4.5C11.5 4.5 5 10.5 5 18.5c0 .55.45 1 1 1 8 0 14-6.5 14-14.5 0-.28-.22-.5-.5-.5Z" fill="currentColor"/>
+              </svg>
+            </span>
+
+            <h3 class="h5 fw-bold text-white mb-0">
+              Vegan Fresh
+            </h3>
+
+          </div>
+
+          <p class="small mb-2">
+            Farm-fresh produce and vegetables presented through
+            a convenient online shopping experience.
+          </p>
+
+          <span class="footer-pill">
+            Fresh Farm Produce
+          </span>
+
         </div>
-        <div class="col-md-3">
-          <h4 class="h6 fw-bold text-white mb-2">Pages</h4>
+
+        <div class="col-6 col-md-6 col-lg-2">
+
+          <h4 class="h6 fw-bold text-white mb-2">
+            Quick Links
+          </h4>
+
           <ul class="list-unstyled small footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="shop.html">Our Products</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
           </ul>
+
         </div>
-        <div class="col-md-4">
-          <h4 class="h6 fw-bold text-white mb-2">Support</h4>
-          <a href="mailto:support@veganfreshorganic.com" class="small text-white text-decoration-underline">support@veganfreshorganic.com</a>
-          <p class="small mb-0 mt-1">Daily Delivery: 7:00 AM - 9:00 PM</p>
+
+        <div class="col-6 col-md-4 col-lg-3">
+
+          <h4 class="h6 fw-bold text-white mb-2">
+            Contact Us
+          </h4>
+
+          <p class="small mb-1">
+            Green Valley Organic Farms
+          </p>
+
+          <p class="small mb-1">
+            <a href="tel:+923001234567"
+              class="text-white text-decoration-none">
+              +92 300 1234567
+            </a>
+          </p>
+
+          <a href="mailto:support@veganfreshorganic.com"
+            class="small text-white text-decoration-underline">
+            support@veganfreshorganic.com
+          </a>
+
         </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+
+          <h4 class="h6 fw-bold text-white mb-2">
+            Delivery Hours
+          </h4>
+
+          <p class="small mb-1">Mon – Sat: 7 AM – 9 PM</p>
+          <p class="small mb-1">Sunday: 8 AM – 6 PM</p>
+          <p class="small mb-0">Fresh Produce</p>
+
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+
+          <h4 class="h6 fw-bold text-white mb-2">
+            Follow Us
+          </h4>
+
+          <div class="footer-social-wrap">
+
+            <a href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle-btn"
+              aria-label="Facebook">
+
+              <svg width="16" height="16" viewBox="0 0 24 24"
+                fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.4H7.7v3.2h2.7V22h3.1Z"/>
+              </svg>
+
+            </a>
+
+            <a href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle-btn"
+              aria-label="Instagram">
+
+              <svg width="16" height="16" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1"
+                  fill="currentColor" stroke="none"/>
+              </svg>
+
+            </a>
+
+            <a href="https://youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle-btn"
+              aria-label="YouTube">
+
+              <svg width="16" height="16" viewBox="0 0 24 24"
+                fill="currentColor" aria-hidden="true">
+                <path d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.6 4.6 12 4.6 12 4.6s-5.6 0-7.5.5A3 3 0 0 0 2.4 7.2 31 31 0 0 0 2 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.9.5 7.5.5 7.5.5s5.6 0 7.5-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22 12a31 31 0 0 0-.4-4.8ZM10 15.2V8.8l5.5 3.2-5.5 3.2Z"/>
+              </svg>
+
+            </a>
+
+          </div>
+
+        </div>
+
       </div>
+
       <div class="footer-bottom-bar">
         <span>© 2026 Vegan Fresh Organic</span>
         <span>Freshness You Can Trust</span>
       </div>
+
     </div>
   </footer>
+
+  <button
+    type="button"
+    id="backToTopBtn"
+    class="back-to-top-btn"
+    aria-label="Back to top"
+    title="Back to top">
+    ↑
+  </button>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/products-data.js"></script>
   <script src="assets/js/cart.js"></script>
+  <script src="assets/js/app.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const button = document.getElementById("backToTopBtn");
+
+      if (!button) return;
+
+      window.addEventListener("scroll", () => {
+        button.classList.toggle("show", window.scrollY > 350);
+      });
+
+      button.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+
 </body>
 </html>

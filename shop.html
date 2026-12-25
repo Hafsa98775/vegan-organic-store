@@ -1,127 +1,651 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Products | Vegan Fresh Organic</title>
+
+  <title>Shop Fresh Produce | Vegan Fresh Organic</title>
+  <meta name="description" content="Explore the Vegan Fresh produce catalogue and browse fresh vegetables.">
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <style>
+    .shop-header {
+      background: #f1f8e9;
+      padding: 55px 0;
+    }
+
+    .shop-layout {
+      padding-top: 45px;
+      padding-bottom: 65px;
+    }
+
+    .shop-sidebar {
+      background: #fff;
+      border: 1px solid #e6eee2;
+      border-radius: 16px;
+      padding: 22px;
+      position: sticky;
+      top: 100px;
+    }
+
+    .shop-sidebar h5 {
+      font-weight: 700;
+    }
+
+    .filter-section {
+      padding: 17px 0;
+      border-bottom: 1px solid #e9eee6;
+    }
+
+    .filter-section:last-child {
+      border-bottom: 0;
+    }
+
+    .shop-product-grid .product-card {
+      height: 100%;
+      border: 1px solid #edf1e9;
+      border-radius: 15px;
+      overflow: hidden;
+      background: #fff;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .shop-product-grid .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 25px rgba(0,0,0,.08);
+    }
+
+    .shop-product-grid .product-image-wrap {
+      min-height: 170px;
+      background: #f1f8e9;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+
+    .shop-product-grid .product-emoji {
+      font-size: 4.5rem;
+    }
+
+    .shop-product-grid .product-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: #2e7d32;
+      color: white;
+      font-size: .72rem;
+      padding: 5px 10px;
+      border-radius: 20px;
+    }
+
+    .shop-product-grid .product-name {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .shop-toolbar {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .shop-toolbar select {
+      min-width: 190px;
+    }
+
+    .quick-view-icon {
+      background: #f1f8e9;
+      min-height: 150px;
+      display: grid;
+      place-items: center;
+      font-size: 5rem;
+      border-radius: 15px;
+    }
+
+    .filter-section .form-check-input:checked {
+      background-color: #2e7d32;
+      border-color: #2e7d32;
+    }
+
+    @media(max-width: 991.98px) {
+      .shop-sidebar {
+        position: static;
+      }
+    }
+
+    @media(max-width: 767px) {
+      .shop-header {
+        padding: 35px 0;
+      }
+
+      .shop-layout {
+        padding-top: 25px;
+      }
+
+      .shop-sidebar {
+        margin-bottom: 10px;
+      }
+
+      .shop-product-grid .product-image-wrap {
+        min-height: 125px;
+      }
+
+      .shop-product-grid .product-emoji {
+        font-size: 3rem;
+      }
+
+      .shop-toolbar {
+        align-items: stretch;
+      }
+
+      .shop-toolbar select {
+        width: 100%;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-  <!-- Top navigation bar -->
+  <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg sticky-top vegan-navbar">
     <div class="container">
+
       <a class="vegan-brand" href="index.html">
-        <span class="leaf-badge" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-            <path d="M19.5 4.5C11.5 4.5 5 10.5 5 18.5c0 .55.45 1 1 1 8 0 14-6.5 14-14.5 0-.28-.22-.5-.5-.5Z" fill="currentColor"/>
-            <path d="M7.5 16.5C11 13 14.5 10 18 7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="15.5" cy="9.5" r="1.4" fill="#ffffff"/>
-          </svg>
-        </span>
+        <span class="leaf-badge" aria-hidden="true">🌿</span>
         <span class="brand-text-wrap">
           <span class="brand-main">Vegan</span>
           <span class="brand-sub">Farm Harvest</span>
         </span>
       </a>
 
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#veganNav" aria-label="Toggle navigation">
+      <button class="navbar-toggler bg-light" type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#veganNav"
+        aria-label="Toggle navigation"
+        aria-controls="veganNav"
+        aria-expanded="false">
         <span class="navbar-toggler-icon"></span>
       </button>
 
       <div class="collapse navbar-collapse" id="veganNav">
+
         <ul class="navbar-nav mx-auto vegan-nav-links">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link active" href="shop.html">Our Products</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="shop.html" aria-current="page">Our Products</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
         </ul>
-        <a href="shop.html" class="btn btn-shop-cta">
-          Shop <span class="cart-counter-badge" id="navCartCount">0</span>
+
+        <a href="cart.html" class="btn btn-shop-cta">
+          Cart
+          <span class="cart-counter-badge" id="navCartCount">0</span>
         </a>
+
       </div>
     </div>
   </nav>
 
-  <!-- Full produce catalog -->
-  <main class="py-5">
+  <!-- PAGE HEADER -->
+  <header class="shop-header text-center">
     <div class="container">
-      <div class="section-heading-wrap">
-        <h1 class="section-heading">All Organic Produce</h1>
-        <p class="section-subtitle">Browse daily harvested organic vegetables and add items directly to your basket.</p>
-      </div>
+      <p class="products-kicker">FRESH FROM THE FARM</p>
+      <h1 class="fw-bold display-5">Shop Fresh Produce</h1>
+      <p class="text-muted mb-0">
+        Explore our selection of fresh vegetables and farm-inspired produce.
+      </p>
+    </div>
+  </header>
 
-      <div class="row justify-content-center mb-4">
-        <div class="col-md-6">
-          <input
-            type="search"
-            id="shopSearchInput"
-            class="form-control rounded-pill px-4 py-2 shadow-sm"
-            placeholder="Search vegetables (e.g., Tomato, Broccoli, Pepper)..."
-          >
+  <!-- SHOP CONTENT -->
+  <main class="container shop-layout">
+
+    <div class="row g-4">
+
+      <!-- FILTER SIDEBAR -->
+      <aside class="col-lg-3" aria-label="Product filters">
+
+        <div class="shop-sidebar">
+
+          <div class="d-flex justify-content-between align-items-center">
+            <h2 class="h5 mb-0">Filters</h2>
+
+            <button class="btn btn-sm btn-outline-success"
+              type="button" id="resetFilters">
+              Reset
+            </button>
+          </div>
+
+          <!-- SEARCH -->
+          <div class="filter-section">
+
+            <label for="shopSearchInput" class="form-label fw-semibold">
+              Search Products
+            </label>
+
+            <input
+              type="search"
+              id="shopSearchInput"
+              class="form-control"
+              placeholder="Search vegetables..."
+              autocomplete="off"
+            >
+
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="filter-section">
+
+            <h3 class="h6 fw-bold mb-3">Categories</h3>
+
+            <div class="form-check mb-2">
+              <input class="form-check-input category-filter"
+                type="checkbox" value="leafy" id="catLeafy">
+              <label class="form-check-label" for="catLeafy">
+                Leafy Greens
+              </label>
+            </div>
+
+            <div class="form-check mb-2">
+              <input class="form-check-input category-filter"
+                type="checkbox" value="peppers" id="catPeppers">
+              <label class="form-check-label" for="catPeppers">
+                Peppers, Tomato &amp; Chili
+              </label>
+            </div>
+
+            <div class="form-check mb-2">
+              <input class="form-check-input category-filter"
+                type="checkbox" value="gourds" id="catGourds">
+              <label class="form-check-label" for="catGourds">
+                Gourds
+              </label>
+            </div>
+
+            <div class="form-check mb-2">
+              <input class="form-check-input category-filter"
+                type="checkbox" value="cauli" id="catCauli">
+              <label class="form-check-label" for="catCauli">
+                Cauliflower &amp; Broccoli
+              </label>
+            </div>
+
+            <div class="form-check">
+              <input class="form-check-input category-filter"
+                type="checkbox" value="root" id="catRoot">
+              <label class="form-check-label" for="catRoot">
+                Root Vegetables
+              </label>
+            </div>
+
+          </div>
+
+          <!-- PRICE -->
+          <div class="filter-section">
+
+            <label for="priceRange" class="form-label fw-bold">
+              Maximum Price:
+              <span id="priceValue">$6.00</span>
+            </label>
+
+            <input
+              type="range"
+              class="form-range"
+              min="1"
+              max="6"
+              step="0.5"
+              value="6"
+              id="priceRange"
+            >
+
+            <div class="d-flex justify-content-between small text-muted">
+              <span>$1.00</span>
+              <span>$6.00</span>
+            </div>
+
+          </div>
+
+          <!-- ORGANIC DEMO FILTER -->
+          <div class="filter-section">
+
+            <h3 class="h6 fw-bold mb-3">Product Type</h3>
+
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                id="organicFilter"
+              >
+
+              <label class="form-check-label" for="organicFilter">
+                Organic Selection
+              </label>
+            </div>
+
+            <small class="text-muted">
+              Demo catalogue classification, not a certification claim.
+            </small>
+
+          </div>
+
         </div>
-      </div>
+      </aside>
 
-      <div class="row g-4 justify-content-center" id="allProductsGrid"></div>
+      <!-- PRODUCT SECTION -->
+      <section class="col-lg-9" aria-label="Shop products">
+
+        <div class="shop-toolbar mb-4">
+
+          <div>
+            <h2 class="h4 fw-bold mb-1">Our Products</h2>
+
+            <p class="text-muted mb-0" aria-live="polite">
+              <span id="shopResultCount">12</span> products found
+            </p>
+          </div>
+
+          <div>
+            <label for="shopSort" class="form-label small mb-1">
+              Sort By
+            </label>
+
+            <select class="form-select" id="shopSort">
+              <option value="default">Default</option>
+              <option value="popularity">Most Popular</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="row g-3 shop-product-grid"
+          id="shopProductsGrid">
+          <!-- Products are rendered by app.js -->
+        </div>
+
+      </section>
+
     </div>
   </main>
 
-  <!-- Footer -->
-  <footer class="vegan-footer">
-    <div class="footer-hills" aria-hidden="true"></div>
-    <div class="container position-relative" style="z-index: 2;">
-      <div class="row g-4 align-items-start">
-        <div class="col-md-5">
-          <h3 class="h5 fw-bold text-white mb-2">Vegan Fresh Organic</h3>
-          <p class="small mb-2">Farm-fresh vegan groceries and organic produce delivered with care from local organic fields.</p>
-          <span class="footer-pill">Certified Chemical-Free Harvest</span>
+  <!-- QUICK VIEW MODAL -->
+  <div class="modal fade" id="quickViewModal"
+    tabindex="-1"
+    aria-labelledby="quickViewTitle"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 rounded-4">
+
+        <div class="modal-header border-0">
+
+          <h2 class="modal-title h5 fw-bold" id="quickViewTitle">
+            Product Details
+          </h2>
+
+          <button type="button" class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"></button>
+
         </div>
-        <div class="col-md-3">
-          <h4 class="h6 fw-bold text-white mb-2">Pages</h4>
-          <ul class="list-unstyled small footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="shop.html">Our Products</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-          </ul>
-        </div>
-        <div class="col-md-4">
-          <h4 class="h6 fw-bold text-white mb-2">Support</h4>
-          <a href="mailto:support@veganfreshorganic.com" class="small text-white text-decoration-underline">support@veganfreshorganic.com</a>
-          <p class="small mb-0 mt-1">Daily Delivery: 7:00 AM - 9:00 PM</p>
+
+        <div class="modal-body pt-0">
+
+          <div class="quick-view-icon mb-3">
+            <span id="qvIcon" aria-hidden="true">🥬</span>
+          </div>
+
+          <span class="badge bg-success mb-2" id="qvTag">
+            Fresh
+          </span>
+
+          <p id="qvDesc" class="text-muted"></p>
+
+          <p class="mb-1">
+            <strong>Farm:</strong>
+            <span id="qvOrigin"></span>
+          </p>
+
+          <p class="mb-3">
+            <strong>Nutrition:</strong>
+            <span id="qvNutrition"></span>
+          </p>
+
+          <div class="row g-3">
+
+            <div class="col-6">
+              <label for="qvWeight" class="form-label fw-semibold">
+                Select Weight
+              </label>
+
+              <select class="form-select" id="qvWeight">
+                <option value="500g">500g</option>
+                <option value="1kg" selected>1kg</option>
+                <option value="2kg">2kg</option>
+                <option value="5kg">5kg</option>
+              </select>
+            </div>
+
+            <div class="col-6">
+              <label for="qvQty" class="form-label fw-semibold">
+                Quantity
+              </label>
+
+              <input
+                type="number"
+                class="form-control"
+                id="qvQty"
+                min="1"
+                max="20"
+                step="1"
+                value="1"
+              >
+            </div>
+
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mt-4">
+
+            <span class="text-muted">Total Price</span>
+
+            <h3 class="h4 text-success fw-bold mb-0" id="qvPrice">
+              $0.00
+            </h3>
+
+          </div>
+
+          <button class="btn btn-success w-100 mt-3"
+            type="button" id="qvAddToCartBtn">
+            Add to Cart
+          </button>
+
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="vegan-footer" id="siteFooter">
+
+    <div class="footer-hills" aria-hidden="true"></div>
+
+    <div class="container position-relative" style="z-index: 2;">
+
+      <div class="row g-4 align-items-start">
+
+        <div class="col-12 col-md-6 col-lg-3">
+
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="leaf-badge footer-leaf-badge" aria-hidden="true">🌿</span>
+            <h3 class="h5 fw-bold text-white mb-0">Vegan Fresh</h3>
+          </div>
+
+          <p class="small mb-2">
+            Fresh produce and farm-inspired vegan groceries
+            presented in a simple online storefront.
+          </p>
+
+          <span class="footer-pill">Freshness You Can Trust</span>
+
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-2">
+
+          <h4 class="h6 fw-bold text-white mb-2">Quick Links</h4>
+
+          <ul class="list-unstyled small footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          </ul>
+
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3">
+
+          <h4 class="h6 fw-bold text-white mb-2">Contact Us</h4>
+
+          <p class="small mb-1">Green Valley Organic Farms</p>
+
+          <p class="small mb-1">
+            <a href="tel:+923001234567"
+              class="text-white text-decoration-none">
+              +92 300 1234567
+            </a>
+          </p>
+
+          <a href="mailto:support@veganfreshorganic.com"
+            class="small text-white text-decoration-underline">
+            support@veganfreshorganic.com
+          </a>
+
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+
+          <h4 class="h6 fw-bold text-white mb-2">Delivery Hours</h4>
+
+          <p class="small mb-1">Mon – Sat: 7 AM – 9 PM</p>
+          <p class="small mb-1">Sunday: 8 AM – 6 PM</p>
+
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+
+          <h4 class="h6 fw-bold text-white mb-2">Follow Us</h4>
+
+          <div class="footer-social-wrap">
+
+            <a href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle-btn"
+              aria-label="Facebook">f</a>
+
+            <a href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle-btn"
+              aria-label="Instagram">◎</a>
+
+            <a href="https://youtube.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle-btn"
+              aria-label="YouTube">▶</a>
+
+          </div>
+
+        </div>
+
+      </div>
+
       <div class="footer-bottom-bar">
         <span>© 2026 Vegan Fresh Organic</span>
         <span>Freshness You Can Trust</span>
       </div>
+
     </div>
   </footer>
 
+  <button type="button"
+    id="backToTopBtn"
+    class="back-to-top-btn"
+    aria-label="Back to top"
+    title="Back to top">↑</button>
+
+  <!-- SCRIPTS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/products-data.js"></script>
   <script src="assets/js/cart.js"></script>
   <script src="assets/js/app.js"></script>
+
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      renderShelfCards("allProductsGrid", PRODUCTS);
+      const range = document.getElementById("priceRange");
+      const value = document.getElementById("priceValue");
+      const resetButton = document.getElementById("resetFilters");
 
-      const searchInput = document.getElementById("shopSearchInput");
-      if (searchInput) {
-        searchInput.addEventListener("input", (e) => {
-          const query = e.target.value.trim().toLowerCase();
-          const matches = PRODUCTS.filter(
-            (item) =>
-              item.name.toLowerCase().includes(query) ||
-              item.category.toLowerCase().includes(query) ||
-              item.tag.toLowerCase().includes(query)
-          );
-          renderShelfCards("allProductsGrid", matches);
+      if (range && value) {
+        range.addEventListener("input", () => {
+          value.textContent = "$" + Number(range.value).toFixed(2);
+        });
+      }
+
+      if (resetButton) {
+        resetButton.addEventListener("click", () => {
+          const search = document.getElementById("shopSearchInput");
+          const sort = document.getElementById("shopSort");
+          const organic = document.getElementById("organicFilter");
+
+          if (search) search.value = "";
+          if (range) range.value = "6";
+          if (sort) sort.value = "default";
+          if (organic) organic.checked = false;
+
+          document.querySelectorAll(".category-filter").forEach(input => {
+            input.checked = false;
+          });
+
+          if (value) value.textContent = "$6.00";
+
+          if (typeof applyShopFilters === "function") {
+            applyShopFilters();
+          }
+        });
+      }
+
+      const backToTop = document.getElementById("backToTopBtn");
+
+      if (backToTop) {
+        backToTop.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
         });
       }
     });
   </script>
+
 </body>
 </html>
